@@ -31,6 +31,6 @@ jobs:
 
       - name: Install staticcheck
         uses: dominikh/staticcheck-action@v1
-        run: staticcheck ./...
-
+        with:
+          version: "latest"
 
